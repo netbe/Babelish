@@ -8,6 +8,7 @@ class Commandline < Thor
 
   CSVCLASSES = [
     {:name => "CSV2Strings", :ext => ".strings"},
+    {:name => "CSV2XCStrings", :ext => ".xcstrings"},
     {:name => "CSV2Android", :ext => ".xml"},
     {:name => "CSV2JSON", :ext => ".json"},
     {:name => "CSV2Php", :ext => ".php"},
@@ -41,6 +42,7 @@ class Commandline < Thor
 
   BASECLASSES = [
     {:name => "Strings2CSV", :ext => ".strings"},
+    {:name => "XCStrings2CSV", :ext => ".xcstrings"},
     {:name => "Android2CSV", :ext => ".xml"},
     {:name => "JSON2CSV", :ext => ".json"},
     {:name => "Php2CSV", :ext => ".php"},

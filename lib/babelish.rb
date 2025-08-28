@@ -14,6 +14,7 @@ require "babelish/csv2strings"
 require "babelish/csv2android"
 require "babelish/csv2php"
 require "babelish/csv2json"
+require "babelish/csv2xcstrings"
 
 # To CSV
 require "babelish/base2csv"
@@ -21,6 +22,7 @@ require "babelish/strings2csv"
 require "babelish/android2csv"
 require "babelish/php2csv"
 require "babelish/json2csv"
+require "babelish/xcstrings2csv"
 
 # General
 require "babelish/language"

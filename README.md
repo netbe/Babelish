@@ -8,6 +8,7 @@
 
 Originally created to deal with localizedStrings files (aka *CSV-to-iOS-Localizable.strings-converter*), this command tool now converts a csv file of translations into the below file formats and vice-versa:
 * .strings (iOS)
+* .xcstrings (iOS String Catalog - Xcode 15+)
 * .xml (Android)
 * .json
 * .php
@@ -34,6 +35,7 @@ Commands:
   babelish csv2json        # Convert CSV file to .json
   babelish csv2php         # Convert CSV file to .php
   babelish csv2strings     # Convert CSV file to .strings
+  babelish csv2xcstrings   # Convert CSV file to .xcstrings (iOS String Catalog)
   babelish csv_download    # Download Google Spreadsheet containing translations
   babelish help [COMMAND]  # Describe available commands or one specific command
   babelish init            # Create a configuration file from template
@@ -42,6 +44,7 @@ Commands:
   babelish php2csv         # Convert .php files to CSV file
   babelish strings2csv     # Convert .strings files to CSV file
   babelish version         # Display current version
+  babelish xcstrings2csv   # Convert .xcstrings files to CSV file
 
 Options:
       [--verbose], [--no-verbose]
