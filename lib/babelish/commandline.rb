@@ -7,11 +7,11 @@ class Commandline < Thor
   map "-v" => :version
 
   CSVCLASSES = [
-    {:name => "CSV2Strings", :ext => ".strings"},
-    {:name => "CSV2XCStrings", :ext => ".xcstrings"},
-    {:name => "CSV2Android", :ext => ".xml"},
-    {:name => "CSV2JSON", :ext => ".json"},
-    {:name => "CSV2Php", :ext => ".php"},
+    { name: "CSV2Strings", ext: ".strings" },
+    { name: "CSV2XCStrings", ext: ".xcstrings" },
+    { name: "CSV2Android", ext: ".xml" },
+    { name: "CSV2JSON", ext: ".json" },
+    { name: "CSV2Php", ext: ".php" }
   ]
 
   CSVCLASSES.each do |klass|
@@ -41,11 +41,11 @@ class Commandline < Thor
   end
 
   BASECLASSES = [
-    {:name => "Strings2CSV", :ext => ".strings"},
-    {:name => "XCStrings2CSV", :ext => ".xcstrings"},
-    {:name => "Android2CSV", :ext => ".xml"},
-    {:name => "JSON2CSV", :ext => ".json"},
-    {:name => "Php2CSV", :ext => ".php"},
+    { name: "Strings2CSV", ext: ".strings" },
+    { name: "XCStrings2CSV", ext: ".xcstrings" },
+    { name: "Android2CSV", ext: ".xml" },
+    { name: "JSON2CSV", ext: ".json" },
+    { name: "Php2CSV", ext: ".php" }
   ]
 
   BASECLASSES.each do |klass|

@@ -1,5 +1,5 @@
-require 'pathname'
-require 'thor'
+require "pathname"
+require "thor"
 module Babelish
   class Csv2Base
     attr_accessor :output_dir, :output_basename

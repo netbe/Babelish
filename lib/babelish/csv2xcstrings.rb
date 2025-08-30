@@ -1,5 +1,5 @@
-require 'json'
-require_relative 'csv2base'
+require "json"
+require_relative "csv2base"
 
 module Babelish
   class CSV2XCStrings < Csv2Base
@@ -98,29 +98,29 @@ module Babelish
     private
     
     def determine_source_language
-      source_lang = 'en'
-      
+      source_lang = "en"
+
       @languages.each do |language|
         next if language.nil?
-        
-        if language.regions.any? { |code| code == 'en' || code.start_with?('en-') }
-          source_lang = 'en'
+
+        if language.regions.any? { |code| code == "en" || code.start_with?("en-") }
+          source_lang = "en"
           break
-        elsif language.code == 'en' || language.code&.start_with?('en-')
-          source_lang = 'en'
+        elsif language.code == "en" || language.code&.start_with?("en-")
+          source_lang = "en"
           break
         end
       end
-      
-      if source_lang == 'en' && !@languages.any? { |lang| lang&.code == 'en' || lang&.regions&.include?('en') }
-        first_lang = @languages.find { |lang| !lang.nil? && !lang.regions.empty? }
-        source_lang = first_lang&.regions&.first || first_lang&.code || 'en'
+
+      if source_lang == "en" && @languages.none? { |lang| lang&.code == "en" || lang&.regions&.include?("en") }
+        first_lang = @languages.detect { |lang| !lang.nil? && !lang.regions.empty? }
+        source_lang = first_lang&.regions&.first || first_lang&.code || "en"
       end
-      
+
       source_lang
     end
     
-    def hash_to_output(content = {})
+    def hash_to_output(*)
       ""
     end
   end
